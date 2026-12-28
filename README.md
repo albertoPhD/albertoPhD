@@ -1,16 +1,15 @@
-## Hi there 👋
+# Alberto López-García
 
-<!--
-**albertoPhD/albertoPhD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Telecommunications engineer · PhD researcher at UPCT · Fulbright visiting researcher at MIT**
 
-Here are some ideas to get you started:
+I design control pulses for quantum sensors and superconducting circuits. A question that runs through my work is how to tell whether a promising simulation will survive imperfect hardware. I use numerical models to test how calibration errors, noise and timing affect a design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected work
+
+- **[Quantum sensing in diamond](https://doi.org/10.1140/epjqt/s40507-025-00358-x)** — I developed a protocol for controlling the double quantum transition of nitrogen-vacancy centers with a single microwave tone.
+- **Superconducting circuits** — At MIT, I study how to drive fast operations in fluxonium while limiting unwanted transitions between energy levels.
+- **[Falcon 9 landing analysis](https://github.com/albertoPhD/IBM-Data-Science-and-Machine-Learning-Capstone-Project)** — My IBM data science capstone follows launch records from collection and SQL exploration to interactive maps and classification in Python.
+
+I’m interested in industrial R&D and applications engineering roles where I can combine physical modeling, optimization and data analysis.
+
+[Portfolio](https://albertophd.github.io/) · [Publications](https://scholar.google.com/citations?user=tftq8dUAAAAJ) · [LinkedIn](https://es.linkedin.com/in/alberto-l%C3%B3pez-garc%C3%ADa-4a0aa8205)
