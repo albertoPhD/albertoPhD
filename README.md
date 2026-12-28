@@ -6,6 +6,7 @@ I design control pulses for quantum sensors and superconducting circuits. A ques
 
 ### Selected work
 
+- **[CNC recovery planner](https://github.com/albertoPhD/cnc-recovery-planner)** — How should a factory reschedule orders after a machine breakdown? In a synthetic two-hour outage, exact scheduling cut weighted tardiness by 59.4% versus earliest-due-date dispatch, while six orders still ran late. The interactive dashboard shows which customers benefit from each decision.
 - **[Quantum control simulator](https://github.com/albertoPhD/quantum-control-simulator)** — Explore how a microwave pulse drives the three spin states of a nitrogen-vacancy center in diamond. I compared numerical evolution with the analytic transfer time from [our paper](https://doi.org/10.1140/epjqt/s40507-025-00358-x) and tested how amplitude errors affect the result.
 - **Superconducting circuits** — At MIT, I study how to drive fast operations in fluxonium while limiting unwanted transitions between energy levels.
 - **[Falcon 9 landing analysis](https://github.com/albertoPhD/IBM-Data-Science-and-Machine-Learning-Capstone-Project)** — I revisited my IBM capstone to correct data leakage and compare four classifiers. The selected model got 14 of 18 launches right, yet missed four of six negative cases. [See the confusion matrix](https://github.com/albertoPhD/IBM-Data-Science-and-Machine-Learning-Capstone-Project#results-on-90-launches).
