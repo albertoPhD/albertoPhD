@@ -6,6 +6,7 @@ I design control pulses for quantum sensors and superconducting circuits. A ques
 
 ### Selected work
 
+- **[Motor bearing monitor](https://github.com/albertoPhD/motor-bearing-monitor)** — I used vibration spectra to correctly locate defects in 20 of 24 motor recordings. All four errors involved the same outer-race defect size. In a separate study, I replayed bearing degradation histories and found that a sustained alarm preceded the final recording in 9 of 11 test runs.
 - **[CNC recovery planner](https://github.com/albertoPhD/cnc-recovery-planner)** — How should a factory reschedule orders after a machine breakdown? In a synthetic two-hour outage, exact scheduling cut weighted tardiness by 59.4% versus earliest-due-date dispatch, while six orders still ran late. The interactive dashboard shows which customers benefit from each decision.
 - **[Quantum control simulator](https://github.com/albertoPhD/quantum-control-simulator)** — Explore how a microwave pulse drives the three spin states of a nitrogen-vacancy center in diamond. I compared numerical evolution with the analytic transfer time from [our paper](https://doi.org/10.1140/epjqt/s40507-025-00358-x) and tested how amplitude errors affect the result.
 - **Superconducting circuits** — At MIT, I study how to drive fast operations in fluxonium while limiting unwanted transitions between energy levels.
