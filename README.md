@@ -6,7 +6,7 @@ I design control pulses for quantum sensors and superconducting circuits. A ques
 
 ### Selected work
 
-- **[Quantum sensing in diamond](https://doi.org/10.1140/epjqt/s40507-025-00358-x)** — I developed a protocol for controlling the double quantum transition of nitrogen-vacancy centers with a single microwave tone.
+- **[Quantum control simulator](https://github.com/albertoPhD/quantum-control-simulator)** — Explore how a microwave pulse drives the three spin states of a nitrogen-vacancy center in diamond. I compared numerical evolution with the analytic transfer time from [our paper](https://doi.org/10.1140/epjqt/s40507-025-00358-x) and tested how amplitude errors affect the result.
 - **Superconducting circuits** — At MIT, I study how to drive fast operations in fluxonium while limiting unwanted transitions between energy levels.
 - **[Falcon 9 landing analysis](https://github.com/albertoPhD/IBM-Data-Science-and-Machine-Learning-Capstone-Project)** — I revisited my IBM capstone to correct data leakage and compare four classifiers. The selected model got 14 of 18 launches right, yet missed four of six negative cases. [See the confusion matrix](https://github.com/albertoPhD/IBM-Data-Science-and-Machine-Learning-Capstone-Project#results-on-90-launches).
 
