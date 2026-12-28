@@ -12,6 +12,7 @@ I’m interested in industrial R&D and applications engineering roles that combi
 
 | Project | What I tested and learned |
 | --- | --- |
+| [Robust quantum control](https://github.com/albertoPhD/robust-quantum-control) | I compared five simulated control pulses across 400 calibration settings. Robust GRAPE reduced the worst gate error from **7.94% to 0.00371%** versus nominal GRAPE, at 2.70× the integrated squared drive. |
 | [Motor bearing diagnostics](https://github.com/albertoPhD/motor-bearing-monitor) | Vibration spectra identified the defect location in **20 of 24 recordings**. In a separate degradation dataset, a sustained alarm preceded the last recording in 9 of 11 test runs. |
 | [CNC production scheduling](https://github.com/albertoPhD/cnc-recovery-planner) | After a simulated two-hour outage, optimized scheduling cut weighted tardiness by **59.4%** compared with earliest-due-date dispatch. Six orders were still late. |
 | [Qutrit tomography](https://github.com/albertoPhD/qutrit-tomography) | At 5,000 shots per basis, correcting simulated detector errors reduced mean trace distance from **0.0789 to 0.0166** across 200 paired trials. |
